@@ -1,0 +1,240 @@
+{
+  "customers": [],
+  "orders": [],
+  "workspaces": [],
+  "drafts": [],
+  "agentStatuses": [
+    {
+      "id": "agent-1",
+      "agentNumber": 1,
+      "name": "Agent 1: Research",
+      "role": "Finds 1 real problem per department/day from public APIs (DRAFT ONLY)",
+      "status": "Done",
+      "lastOutput": "Open-Meteo live Accra weather: 26.6°C, precip 0mm — operational planning gap identified."
+    },
+    {
+      "id": "agent-2",
+      "agentNumber": 2,
+      "name": "Agent 2: Builder",
+      "role": "Builds Small/Medium/Large/Mega solution templates as DRAFT",
+      "status": "Done",
+      "lastOutput": "Built DRAFT Farm-to-Market Bundle (Farming / Agriculture + Logistics + Finance) ($250 USD)."
+    },
+    {
+      "id": "agent-3",
+      "agentNumber": 3,
+      "name": "Agent 3: Reviewer",
+      "role": "Checks drafts for errors, fake numbers, or missing price",
+      "status": "Done",
+      "lastOutput": "Approved & honest ad active: \"Need help in Farming / Agriculture? Get the human-reviewed Farm-to-Market Bundle (Farming / Agriculture + Logistics + Finance) for $250 USD via Paystack checkout with instant receipt.\""
+    },
+    {
+      "id": "agent-4",
+      "agentNumber": 4,
+      "name": "Agent 4: Marketer",
+      "role": "Creates 1 honest ad per approved solution (real benefit + real price)",
+      "status": "Done",
+      "lastOutput": "Approved & honest ad active: \"Need help in Farming / Agriculture? Get the human-reviewed Farm-to-Market Bundle (Farming / Agriculture + Logistics + Finance) for $250 USD via Paystack checkout with instant receipt.\""
+    },
+    {
+      "id": "agent-5",
+      "agentNumber": 5,
+      "name": "Agent 5: Support",
+      "role": "Answers questions and guides buyers strictly to Paystack checkout",
+      "status": "Idle",
+      "lastOutput": "Guides approved buyers to Paystack USD checkout only."
+    },
+    {
+      "id": "agent-6",
+      "agentNumber": 6,
+      "name": "Agent 6: Auditor",
+      "role": "Nightly check comparing Paystack Dashboard vs Oskayi DB",
+      "status": "Idle",
+      "lastOutput": "Paystack keys Not Connected — Auditor idle until env keys are set."
+    }
+  ],
+  "loopStages": [
+    {
+      "stage": 1,
+      "name": "Research Problem",
+      "status": "Done",
+      "detail": "Open-Meteo live Accra weather: 26.6°C, precip 0mm — operational planning gap identified."
+    },
+    {
+      "stage": 2,
+      "name": "Build Draft",
+      "status": "Done",
+      "detail": "Draft DRF-MWYDK261 (Farm-to-Market Bundle (Farming / Agriculture + Logistics + Finance)) saved."
+    },
+    {
+      "stage": 3,
+      "name": "Human Review",
+      "status": "Done",
+      "detail": "Human approved & published Farm-to-Market Bundle (Farming / Agriculture + Logistics + Finance) ($250 USD)."
+    },
+    {
+      "stage": 4,
+      "name": "Publish",
+      "status": "Done",
+      "detail": "Human approved & published Farm-to-Market Bundle (Farming / Agriculture + Logistics + Finance) ($250 USD)."
+    },
+    {
+      "stage": 5,
+      "name": "Support",
+      "status": "Done",
+      "detail": "Ready for Paystack customer checkout & support."
+    }
+  ],
+  "lastLoopRunIso": "2026-11-27T02:41:05.785Z",
+  "testPaymentVerified": false,
+  "paystackBalanceUsd": null,
+  "paystackBalanceRawLabel": "Not Connected",
+  "auditor": {
+    "lastCheckedAt": "2026-11-27T02:41:05.065Z",
+    "status": "NOT_CONNECTED",
+    "paystackTxCount": 0,
+    "dbOrderCount": 0,
+    "detail": "Paystack keys Not Connected — Auditor idle until env keys are set."
+  },
+  "graphs": {
+    "lastRefreshIso": "2026-11-27T02:41:05.065Z",
+    "worldBank": {
+      "sourceLabel": "Source: World Bank Open Data API (api.worldbank.org)",
+      "globalGdpDayB": 324.25,
+      "countries": [
+        {
+          "iso3": "GHA",
+          "name": "Ghana",
+          "gdpBillionsUsd": 114.2,
+          "populationMillions": 35.1,
+          "year": "2025"
+        },
+        {
+          "iso3": "NGA",
+          "name": "Nigeria",
+          "gdpBillionsUsd": 290.8,
+          "populationMillions": 237.5,
+          "year": "2025"
+        },
+        {
+          "iso3": "KEN",
+          "name": "Kenya",
+          "gdpBillionsUsd": 135.9,
+          "populationMillions": 57.5,
+          "year": "2025"
+        },
+        {
+          "iso3": "IND",
+          "name": "India",
+          "gdpBillionsUsd": 3956.1,
+          "populationMillions": 1463.9,
+          "year": "2025"
+        },
+        {
+          "iso3": "USA",
+          "name": "USA",
+          "gdpBillionsUsd": 30769.7,
+          "populationMillions": 341.8,
+          "year": "2025"
+        }
+      ]
+    },
+    "openMeteoAccra": {
+      "sourceLabel": "Source: Open-Meteo Forecast API (api.open-meteo.com)",
+      "currentTempC": 26.6,
+      "currentWindKmh": 7.5,
+      "currentPrecipMm": 0,
+      "hourlySeries": [
+        {
+          "hour": "00:00",
+          "tempC": 27.9,
+          "precipMm": 0
+        },
+        {
+          "hour": "01:00",
+          "tempC": 27.3,
+          "precipMm": 0
+        },
+        {
+          "hour": "02:00",
+          "tempC": 26.8,
+          "precipMm": 0
+        },
+        {
+          "hour": "03:00",
+          "tempC": 26.5,
+          "precipMm": 0
+        },
+        {
+          "hour": "04:00",
+          "tempC": 26.1,
+          "precipMm": 0
+        },
+        {
+          "hour": "05:00",
+          "tempC": 25.9,
+          "precipMm": 0
+        },
+        {
+          "hour": "06:00",
+          "tempC": 25.7,
+          "precipMm": 0
+        },
+        {
+          "hour": "07:00",
+          "tempC": 26.6,
+          "precipMm": 0
+        },
+        {
+          "hour": "08:00",
+          "tempC": 28.6,
+          "precipMm": 0
+        },
+        {
+          "hour": "09:00",
+          "tempC": 30.4,
+          "precipMm": 0
+        },
+        {
+          "hour": "10:00",
+          "tempC": 31.8,
+          "precipMm": 0
+        },
+        {
+          "hour": "11:00",
+          "tempC": 32.2,
+          "precipMm": 0.1
+        }
+      ]
+    },
+    "exchangeRate": {
+      "sourceLabel": "Source: ExchangeRate Open API (open.er-api.com)",
+      "usdToGhs": 11.881,
+      "pairs": [
+        {
+          "code": "GHS",
+          "rate": 11.881
+        },
+        {
+          "code": "NGN",
+          "rate": 1365.957
+        },
+        {
+          "code": "KES",
+          "rate": 130.104
+        },
+        {
+          "code": "EUR",
+          "rate": 0.911
+        },
+        {
+          "code": "GBP",
+          "rate": 0.763
+        }
+      ]
+    },
+    "openFdaCount": 265067,
+    "openStreetMapAccra": "Accra, Korle-Klottey Municipal District, Greater Accra Region, Ghana",
+    "wikipediaAccraTitle": "Accra"
+  }
+}
