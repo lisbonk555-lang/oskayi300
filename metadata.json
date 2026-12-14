@@ -1,9 +1,7 @@
 {
   "name": "Oskayi Consult",
-  "description": "Official Oskayi Consult digital suite: Oskayi House Generated, Oskayi House Cost Killer, Oskayi Before & After Renovation, Smart City Planner, and AI Influencer Clone.",
-  "requestFramePermissions": [
-    "microphone"
-  ],
+  "description": "Oskayi Consult - We Build For Workers - National Affordable Housing Program on Oskayi.com.",
+  "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
   ]
